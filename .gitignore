@@ -1,0 +1,12 @@
+node_modules/
+*.log
+.env
+.DS_Store
+ios/
+android/
+.expo/
+.expo-shared/
+build/
+dist/
+*.apk
+*.aab
